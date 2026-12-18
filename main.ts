@@ -1,24 +1,25 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-const card = `2 A.M. Peanut-Chili Noodle Rescue — serves 1, 8 min, 1 pan
+const card = `Crispy Smashed Chickpea & Jammy-Egg Skillet — 1 serving, 12 min
 
 INGREDIENTS
-85g instant noodles or spaghetti
-2 Tbsp (32g) peanut butter
-1 Tbsp soy sauce; 2 tsp rice or black vinegar
-1 tsp sugar/honey; 1-2 tsp chili crisp
-60g frozen peas/sweetcorn (optional)
-1 egg (optional); 120ml noodle water, saved
+240g chickpeas, drained (400g tin); save 80ml liquid
+1 Tbsp each oil, tomato paste; 1 grated garlic clove
+1 tsp smoked paprika; 1/2 tsp cumin; pinch chili
+200g tinned tomatoes; 1/2 tsp each sugar, salt
+1 egg; 1 tsp lemon/vinegar; toast/rice
 
 METHOD
-1. Boil noodles in 750ml water, 1 min less than the packet says. Add peas for the last 60 sec. Scoop out 120ml water, then drain.
-2. In your eating bowl, whisk peanut butter, soy, vinegar, sugar, chili. Add hot noodle water 1 Tbsp at a time (about 6) until it pours like single cream.
-3. Tip noodles in; toss 30 sec. Too thick? Add water 1 Tbsp at a time — coat, don't pool.
-4. Optional: fry egg in 1 tsp oil, medium heat, 2 min (set whites, runny yolk); lay on top.
+1. 20cm pan, medium-high: oil, chickpeas; smash half with mug. Leave 3 min until undersides deep-gold, edges crisp.
+2. Add paste, spices, garlic; fry 60 sec until brick-red, sweet-smelling.
+3. Add tomatoes, sugar, salt, 80ml liquid. Simmer 4 min until sauce coats spoon, trail holds 2 sec.
+4. Make well, crack in egg, lid on, low 3-4 min: whites opaque, yolk wobbles. Lemon over, serve on toast/rice.
 
-PRO TIP: Build the sauce in the eating bowl — hot starchy water melts peanut butter silky, and saves a pan at 2 a.m.`;
+SWAPS: 240g white beans for chickpeas; 80g tuna for egg; 120ml passata + 60ml water for tomatoes.
+PRO TIP: Smashed half = crisp edges + creamy centres thickening sauce — one pan, no blender, minimal washing-up.`;
 
+/* v2 changed hinge: smashed-chickpea skillet replaces the v1 peanut-noodle card; trimmed to the 600-950 char card window. */
 const outDir = process.env.MAKEFUN_OUTPUT_DIR || "/output";
 mkdirSync(outDir, { recursive: true });
 writeFileSync(join(outDir, "entry.txt"), card, "utf8");
